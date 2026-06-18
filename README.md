@@ -1,61 +1,70 @@
 # Hall Management Seating Map
 
 A Next.js application for viewing and selecting seats in a live venue seating chart.
-Built with React, TypeScript, and a custom context reducer for managing selection state.
+Built with React, TypeScript, and Tailwind CSS, with a custom context reducer for
+managing selection state.
 
-🎯 Features
-Interactive seating map – Click on available seats to toggle selection.
+## 🎯 Features
 
-Real‑time status display – Seats show as available, sold, reserved, or held with distinct styling.
+- **Interactive seating map** – Click an available seat to toggle its selection.
+- **Real-time status display** – Seats render as available, sold, reserved, or held,
+  each with distinct styling.
+- **Smart validation** – Only available seats can be selected, up to a maximum of 8 per session.
+- **Keyboard navigation** – Move between seats with the Arrow keys or Tab; the focused
+  seat drives the detail panel.
+- **Persistent state** – The current selection is saved to `localStorage` and restored
+  automatically on reload.
 
-Smart validation – Only available seats can be selected, maximum 8 seats per session.
+## 🚀 Getting Started
 
-Visual feedback – Hover and focus states, error messages for invalid actions.
+Install dependencies:
 
-Persistent state – Rehydration of selection from external sources (e.g., URL, storage).
-
-# Install dependencies
-
+```bash
 npm install
-Development
+```
 
+Start the development server:
 
-`npm run dev`
+```bash
+npm run dev
+```
 
-Open http://localhost:3000 in your browser.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-The seating chart will load the venue.json file from the public folder automatically.
+The seating chart automatically loads `venue.json` from the `public` folder.
 
+## ⚙️ Configuration
 
-Styling Seats
-Seat colours are typically defined in globals.css or a component CSS module. Look for classes like .seat-available, .seat-sold, etc. You can modify colours, sizes, and hover effects there.
+### Styling seats
 
-Selection Limits
-The maximum number of selected seats (currently 8) is defined in the reducer inside SeatingContext.tsx. Search for newSelected.size >= 8 to adjust.
+Seat appearance is defined with Tailwind utility classes inline in
+[src/app/page.tsx](src/app/page.tsx). Each seat's classes are chosen from its
+`status` and `priceTier`, so adjust colors, sizes, and effects there.
 
-🧪 Example Usage
+### Selection limit
 
-Open the app at http://localhost:3000.
+The maximum number of selected seats (currently 8) lives in the reducer inside
+[src/context/SeatingContext.tsx](src/context/SeatingContext.tsx). Search for
+`newSelected.size >= 8` to change it.
 
-You’ll see the seating chart with coloured seats:
+## 🧪 Example Usage
 
-Green = available
+1. Open the app at [http://localhost:3000](http://localhost:3000).
+2. The seating chart loads with color-coded seats:
+   - **Tier colors** (emerald / blue / cyan / fuchsia) = available, by price tier
+   - **Grey / dimmed** = sold
+   - **Amber** = reserved
+   - **Purple** = held
+3. Click any available seat to select it – it highlights in indigo.
+4. The summary panel shows the selected seats and running subtotal (max 8).
+5. Clicking an unavailable seat shows an error message.
+6. Click a selected seat again to deselect it.
 
-Red = sold
+## 📦 Deployment
 
-Grey = reserved / held
+Build and run the production version:
 
-Click any green seat to select it – it will highlight (e.g., turn blue).
-
-A counter shows how many seats you have selected (max 8).
-
-If you click an unavailable seat, an error message appears.
-
-Click a selected seat again to deselect it.
-
-📦 Deployment
-Build the production version:
-
-bash
+```bash
 npm run build
 npm start
+```
