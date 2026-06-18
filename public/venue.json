@@ -1,0 +1,972 @@
+{
+  "id": "arena-simple",
+  "name": "Metropolitan Hall",
+  "sections": [
+    {
+      "id": "MAIN",
+      "name": "Main Hall",
+      "rows": [
+        {
+          "id": "MAIN-ROW-A",
+          "name": "A",
+          "seats": [
+            {
+              "id": "MAIN-A-1",
+              "number": 1,
+              "x": 798,
+              "y": 300,
+              "status": "sold",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-A-2",
+              "number": 2,
+              "x": 843,
+              "y": 300,
+              "status": "available",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-A-3",
+              "number": 3,
+              "x": 888,
+              "y": 300,
+              "status": "sold",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-A-4",
+              "number": 4,
+              "x": 933,
+              "y": 300,
+              "status": "available",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-A-5",
+              "number": 5,
+              "x": 978,
+              "y": 300,
+              "status": "sold",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-A-6",
+              "number": 6,
+              "x": 1023,
+              "y": 300,
+              "status": "reserved",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-A-7",
+              "number": 7,
+              "x": 1068,
+              "y": 300,
+              "status": "reserved",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-A-8",
+              "number": 8,
+              "x": 1113,
+              "y": 300,
+              "status": "available",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-A-9",
+              "number": 9,
+              "x": 1158,
+              "y": 300,
+              "status": "sold",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-A-10",
+              "number": 10,
+              "x": 1203,
+              "y": 300,
+              "status": "available",
+              "priceTier": "VIP",
+              "price": 250
+            }
+          ]
+        },
+        {
+          "id": "MAIN-ROW-B",
+          "name": "B",
+          "seats": [
+            {
+              "id": "MAIN-B-1",
+              "number": 1,
+              "x": 798,
+              "y": 345,
+              "status": "sold",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-B-2",
+              "number": 2,
+              "x": 843,
+              "y": 345,
+              "status": "available",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-B-3",
+              "number": 3,
+              "x": 888,
+              "y": 345,
+              "status": "sold",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-B-4",
+              "number": 4,
+              "x": 933,
+              "y": 345,
+              "status": "held",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-B-5",
+              "number": 5,
+              "x": 978,
+              "y": 345,
+              "status": "available",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-B-6",
+              "number": 6,
+              "x": 1023,
+              "y": 345,
+              "status": "sold",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-B-7",
+              "number": 7,
+              "x": 1068,
+              "y": 345,
+              "status": "sold",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-B-8",
+              "number": 8,
+              "x": 1113,
+              "y": 345,
+              "status": "available",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-B-9",
+              "number": 9,
+              "x": 1158,
+              "y": 345,
+              "status": "reserved",
+              "priceTier": "VIP",
+              "price": 250
+            },
+            {
+              "id": "MAIN-B-10",
+              "number": 10,
+              "x": 1203,
+              "y": 345,
+              "status": "held",
+              "priceTier": "VIP",
+              "price": 250
+            }
+          ]
+        },
+        {
+          "id": "MAIN-ROW-C",
+          "name": "C",
+          "seats": [
+            {
+              "id": "MAIN-C-1",
+              "number": 1,
+              "x": 798,
+              "y": 390,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-C-2",
+              "number": 2,
+              "x": 843,
+              "y": 390,
+              "status": "sold",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-C-3",
+              "number": 3,
+              "x": 888,
+              "y": 390,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-C-4",
+              "number": 4,
+              "x": 933,
+              "y": 390,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-C-5",
+              "number": 5,
+              "x": 978,
+              "y": 390,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-C-6",
+              "number": 6,
+              "x": 1023,
+              "y": 390,
+              "status": "sold",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-C-7",
+              "number": 7,
+              "x": 1068,
+              "y": 390,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-C-8",
+              "number": 8,
+              "x": 1113,
+              "y": 390,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-C-9",
+              "number": 9,
+              "x": 1158,
+              "y": 390,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-C-10",
+              "number": 10,
+              "x": 1203,
+              "y": 390,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            }
+          ]
+        },
+        {
+          "id": "MAIN-ROW-D",
+          "name": "D",
+          "seats": [
+            {
+              "id": "MAIN-D-1",
+              "number": 1,
+              "x": 798,
+              "y": 435,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-D-2",
+              "number": 2,
+              "x": 843,
+              "y": 435,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-D-3",
+              "number": 3,
+              "x": 888,
+              "y": 435,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-D-4",
+              "number": 4,
+              "x": 933,
+              "y": 435,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-D-5",
+              "number": 5,
+              "x": 978,
+              "y": 435,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-D-6",
+              "number": 6,
+              "x": 1023,
+              "y": 435,
+              "status": "sold",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-D-7",
+              "number": 7,
+              "x": 1068,
+              "y": 435,
+              "status": "sold",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-D-8",
+              "number": 8,
+              "x": 1113,
+              "y": 435,
+              "status": "sold",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-D-9",
+              "number": 9,
+              "x": 1158,
+              "y": 435,
+              "status": "held",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-D-10",
+              "number": 10,
+              "x": 1203,
+              "y": 435,
+              "status": "sold",
+              "priceTier": "Premium",
+              "price": 150
+            }
+          ]
+        },
+        {
+          "id": "MAIN-ROW-E",
+          "name": "E",
+          "seats": [
+            {
+              "id": "MAIN-E-1",
+              "number": 1,
+              "x": 798,
+              "y": 480,
+              "status": "sold",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-E-2",
+              "number": 2,
+              "x": 843,
+              "y": 480,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-E-3",
+              "number": 3,
+              "x": 888,
+              "y": 480,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-E-4",
+              "number": 4,
+              "x": 933,
+              "y": 480,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-E-5",
+              "number": 5,
+              "x": 978,
+              "y": 480,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-E-6",
+              "number": 6,
+              "x": 1023,
+              "y": 480,
+              "status": "sold",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-E-7",
+              "number": 7,
+              "x": 1068,
+              "y": 480,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-E-8",
+              "number": 8,
+              "x": 1113,
+              "y": 480,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-E-9",
+              "number": 9,
+              "x": 1158,
+              "y": 480,
+              "status": "sold",
+              "priceTier": "Premium",
+              "price": 150
+            },
+            {
+              "id": "MAIN-E-10",
+              "number": 10,
+              "x": 1203,
+              "y": 480,
+              "status": "available",
+              "priceTier": "Premium",
+              "price": 150
+            }
+          ]
+        },
+        {
+          "id": "MAIN-ROW-F",
+          "name": "F",
+          "seats": [
+            {
+              "id": "MAIN-F-1",
+              "number": 1,
+              "x": 798,
+              "y": 525,
+              "status": "reserved",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-F-2",
+              "number": 2,
+              "x": 843,
+              "y": 525,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-F-3",
+              "number": 3,
+              "x": 888,
+              "y": 525,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-F-4",
+              "number": 4,
+              "x": 933,
+              "y": 525,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-F-5",
+              "number": 5,
+              "x": 978,
+              "y": 525,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-F-6",
+              "number": 6,
+              "x": 1023,
+              "y": 525,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-F-7",
+              "number": 7,
+              "x": 1068,
+              "y": 525,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-F-8",
+              "number": 8,
+              "x": 1113,
+              "y": 525,
+              "status": "reserved",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-F-9",
+              "number": 9,
+              "x": 1158,
+              "y": 525,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-F-10",
+              "number": 10,
+              "x": 1203,
+              "y": 525,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            }
+          ]
+        },
+        {
+          "id": "MAIN-ROW-G",
+          "name": "G",
+          "seats": [
+            {
+              "id": "MAIN-G-1",
+              "number": 1,
+              "x": 798,
+              "y": 570,
+              "status": "held",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-G-2",
+              "number": 2,
+              "x": 843,
+              "y": 570,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-G-3",
+              "number": 3,
+              "x": 888,
+              "y": 570,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-G-4",
+              "number": 4,
+              "x": 933,
+              "y": 570,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-G-5",
+              "number": 5,
+              "x": 978,
+              "y": 570,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-G-6",
+              "number": 6,
+              "x": 1023,
+              "y": 570,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-G-7",
+              "number": 7,
+              "x": 1068,
+              "y": 570,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-G-8",
+              "number": 8,
+              "x": 1113,
+              "y": 570,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-G-9",
+              "number": 9,
+              "x": 1158,
+              "y": 570,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-G-10",
+              "number": 10,
+              "x": 1203,
+              "y": 570,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            }
+          ]
+        },
+        {
+          "id": "MAIN-ROW-H",
+          "name": "H",
+          "seats": [
+            {
+              "id": "MAIN-H-1",
+              "number": 1,
+              "x": 798,
+              "y": 615,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-H-2",
+              "number": 2,
+              "x": 843,
+              "y": 615,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-H-3",
+              "number": 3,
+              "x": 888,
+              "y": 615,
+              "status": "held",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-H-4",
+              "number": 4,
+              "x": 933,
+              "y": 615,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-H-5",
+              "number": 5,
+              "x": 978,
+              "y": 615,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-H-6",
+              "number": 6,
+              "x": 1023,
+              "y": 615,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-H-7",
+              "number": 7,
+              "x": 1068,
+              "y": 615,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-H-8",
+              "number": 8,
+              "x": 1113,
+              "y": 615,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-H-9",
+              "number": 9,
+              "x": 1158,
+              "y": 615,
+              "status": "sold",
+              "priceTier": "Main",
+              "price": 95
+            },
+            {
+              "id": "MAIN-H-10",
+              "number": 10,
+              "x": 1203,
+              "y": 615,
+              "status": "available",
+              "priceTier": "Main",
+              "price": 95
+            }
+          ]
+        },
+        {
+          "id": "MAIN-ROW-I",
+          "name": "I",
+          "seats": [
+            {
+              "id": "MAIN-I-1",
+              "number": 1,
+              "x": 798,
+              "y": 660,
+              "status": "sold",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-I-2",
+              "number": 2,
+              "x": 843,
+              "y": 660,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-I-3",
+              "number": 3,
+              "x": 888,
+              "y": 660,
+              "status": "sold",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-I-4",
+              "number": 4,
+              "x": 933,
+              "y": 660,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-I-5",
+              "number": 5,
+              "x": 978,
+              "y": 660,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-I-6",
+              "number": 6,
+              "x": 1023,
+              "y": 660,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-I-7",
+              "number": 7,
+              "x": 1068,
+              "y": 660,
+              "status": "sold",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-I-8",
+              "number": 8,
+              "x": 1113,
+              "y": 660,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-I-9",
+              "number": 9,
+              "x": 1158,
+              "y": 660,
+              "status": "held",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-I-10",
+              "number": 10,
+              "x": 1203,
+              "y": 660,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            }
+          ]
+        },
+        {
+          "id": "MAIN-ROW-J",
+          "name": "J",
+          "seats": [
+            {
+              "id": "MAIN-J-1",
+              "number": 1,
+              "x": 798,
+              "y": 705,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-J-2",
+              "number": 2,
+              "x": 843,
+              "y": 705,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-J-3",
+              "number": 3,
+              "x": 888,
+              "y": 705,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-J-4",
+              "number": 4,
+              "x": 933,
+              "y": 705,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-J-5",
+              "number": 5,
+              "x": 978,
+              "y": 705,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-J-6",
+              "number": 6,
+              "x": 1023,
+              "y": 705,
+              "status": "sold",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-J-7",
+              "number": 7,
+              "x": 1068,
+              "y": 705,
+              "status": "reserved",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-J-8",
+              "number": 8,
+              "x": 1113,
+              "y": 705,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-J-9",
+              "number": 9,
+              "x": 1158,
+              "y": 705,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            },
+            {
+              "id": "MAIN-J-10",
+              "number": 10,
+              "x": 1203,
+              "y": 705,
+              "status": "available",
+              "priceTier": "Value",
+              "price": 50
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
