@@ -14,16 +14,16 @@ Visual feedback – Hover and focus states, error messages for invalid actions.
 
 Persistent state – Rehydration of selection from external sources (e.g., URL, storage).
 
-Random venue generation – Script to produce a fresh venue.json with randomised seat statuses.
-
 # Install dependencies
+
 npm install
 Development
 
 
-bash
-npm run dev
+`npm run dev`
+
 Open http://localhost:3000 in your browser.
+
 The seating chart will load the venue.json file from the public folder automatically.
 
 
@@ -34,6 +34,7 @@ Selection Limits
 The maximum number of selected seats (currently 8) is defined in the reducer inside SeatingContext.tsx. Search for newSelected.size >= 8 to adjust.
 
 🧪 Example Usage
+
 Open the app at http://localhost:3000.
 
 You’ll see the seating chart with coloured seats:

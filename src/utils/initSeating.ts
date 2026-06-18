@@ -1,22 +1,12 @@
-import { FlatSeat, Venue } from '@/types/venue';
+import React from 'react';
+import { FlatSeat, Venue, SeatingAction } from '@/types/venue';
 
-interface InitSeatingParams {
-  setFlatSeats: (seats: FlatSeat[]) => void;
-  setSelectedSeatIds: (ids: Set<string>) => void;
-  setIsLoading: (loading: boolean) => void;
-}
-
-export async function initSeating({
-  setFlatSeats,
-  setSelectedSeatIds,
-  setIsLoading,
-}: InitSeatingParams) {
+export async function initSeating(dispatch: React.Dispatch<SeatingAction>) {
   try {
-    const res = await fetch("/venue.json");
-    if (!res.ok) throw new Error("Failed to fetch seating data");
+    const res = await fetch('/venue.json');
+    if (!res.ok) throw new Error('Failed to fetch seating data');
     const venueData: Venue = await res.json();
 
-    // Flatten the seat structure
     const seats: FlatSeat[] = [];
     for (const section of venueData.sections) {
       for (const row of section.rows) {
@@ -35,23 +25,19 @@ export async function initSeating({
         }
       }
     }
-    setFlatSeats(seats);
+    dispatch({ type: 'SET_SEATS', payload: seats });
 
-    // Restore saved selection from localStorage
-    const stored = localStorage.getItem("metropolitan_selected_seats");
+    // Restore saved selection from localStorage. The reducer validates the
+    // ids against loaded seats and caps the selection at the max.
+    const stored = localStorage.getItem('metropolitan_selected_seats');
     if (stored) {
       const parsed = JSON.parse(stored);
       if (Array.isArray(parsed)) {
-        const validIds = parsed.filter((id) => {
-          const seat = seats.find((s) => s.id === id);
-          return seat && seat.status === "available";
-        });
-        setSelectedSeatIds(new Set(validIds));
+        dispatch({ type: 'REHYDRATE_SELECTION', payload: parsed });
       }
     }
   } catch (err) {
-    console.error("Failed to load seating map:", err);
-  } finally {
-    setIsLoading(false);
+    console.error('Failed to load seating map:', err);
+    dispatch({ type: 'SET_SEATS', payload: [] });
   }
 }

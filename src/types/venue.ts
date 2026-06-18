@@ -4,7 +4,6 @@ import { SeatStatus } from "@/types/enums"
 export type SeatingAction =
   | { type: 'SET_SEATS'; payload: FlatSeat[] }
   | { type: 'TOGGLE_SEAT'; payload: string }
-  | { type: 'SET_HOVERED'; payload: string | null }
   | { type: 'SET_FOCUSED'; payload: string | null }
   | { type: 'CLEAR_ERROR' }
   | { type: 'REHYDRATE_SELECTION'; payload: string[] };
@@ -26,7 +25,6 @@ export interface Venue {
 export interface SeatingState {
   flatSeats: FlatSeat[];
   selectedSeatIds: Set<string>;
-  hoveredSeatId: string | null;
   focusedSeatId: string | null;
   error: string | null;
   isLoading: boolean;

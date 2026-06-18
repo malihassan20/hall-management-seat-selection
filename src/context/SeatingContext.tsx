@@ -6,7 +6,6 @@ import { SeatingState,SeatingAction  } from '@/types/venue';
 const initialState: SeatingState = {
   flatSeats: [],
   selectedSeatIds: new Set(),
-  hoveredSeatId: null,
   focusedSeatId: null,
   error: null,
   isLoading: true,
@@ -57,12 +56,6 @@ export function seatingReducer(state: SeatingState, action: SeatingAction): Seat
       }
     }
 
-    case 'SET_HOVERED':
-      return {
-        ...state,
-        hoveredSeatId: action.payload,
-      };
-
     case 'SET_FOCUSED':
       return {
         ...state,
@@ -83,7 +76,9 @@ export function seatingReducer(state: SeatingState, action: SeatingAction): Seat
 
       return {
         ...state,
-        selectedSeatIds: new Set(validIds),
+        // Cap at the same max enforced when selecting (8) so a tampered or
+        // stale persisted value can't restore an over-limit selection.
+        selectedSeatIds: new Set(validIds.slice(0, 8)),
       };
     }
 
